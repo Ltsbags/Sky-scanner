@@ -1,0 +1,6 @@
+{
+  "name": "SkyScanner",
+  "description": "Smart Travel Starts Here - Premium AI-Powered Travel Metasearch Engine",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
